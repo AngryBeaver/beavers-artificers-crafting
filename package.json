@@ -1,7 +1,7 @@
 {
   "name": "beavers-artificer-crafting",
   "title": "Beaver's Artificer's Crafting",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "<p>Artificer recipes for Beaver's Crafting (dnd5e, D&D 2024): Tinker's Magic and the plans of Replicate Magic Item.</p><p>The items of the Artificer's own plans (Manifold Tool, Repeating Shot, …) are not in the SRD. If you own Eberron: Forge of the Artificer on D&D Beyond, <a href='https://github.com/AngryBeaver/beavers-beyond-parser' target='_blank'>Beaver's Beyond Parser</a> imports your copy into your world and this module uses its items and its Artificer class.</p>",
   "devDir": "c:\\vtts\\v14.368\\Data\\modules",
   "type": "module",
