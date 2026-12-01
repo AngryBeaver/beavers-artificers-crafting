@@ -1,5 +1,8 @@
 {
   "beaversArtificersCrafting": {
+    "halvedTime": {
+      "description": "Tools of the Trade: an Artificer crafts the items of their subclass in half the days of work (rounded up): Alchemist potions, Armorer armor and shields, Artillerist wands, Battle Smith weapons, Cartographer spell scrolls."
+    },
     "tinkersMagic": {
       "missing": "needs the feature Tinker's Magic",
       "noUses": "needs {quantity} uses of Tinker's Magic"
@@ -11,6 +14,15 @@
       "oldestVanished": "Replicate Magic Item: more items than allowed, the oldest vanishes: {items}",
       "planVanished": "Replicate Magic Item: the plan was replaced, its items vanish: {items}"
     },
-    "missingItem": "\"{name}\" ({type}) is not in the SRD 5.2: the Dungeon Master needs this item from its book (a compendium or world item with this name and type)."
+    "missingItem": "\"{name}\" ({type}) is not in the SRD 5.2: the Dungeon Master needs this item from its book (a compendium or world item with this name and type).",
+    "parserHint": {
+      "title": "Items from your book",
+      "missing": "\"{item}\" is not in the SRD 5.2 nor in any compendium of this world. Such items come from your books: the Artificer's own plans (Manifold Tool, …) from Eberron: Forge of the Artificer, the others from the Dungeon Master's Guide.",
+      "notInstalled": "If you own the book on D&D Beyond, {parser} imports your copy into compendiums of your world, with its items, and this module uses them. Without a copy on D&D Beyond it can't help: make the items yourself (a compendium or world item with the same name and type). Install it on Foundry's setup screen: Add-on Modules → Install Module → Manifest URL.",
+      "inactive": "{parser} is installed but not active in this world. If you own the book on D&D Beyond: activate it in Manage Modules and import the book, then the items are found.",
+      "active": "If you own the book on D&D Beyond, import it with {parser}: the button \"Import Sourcebook\" in the Compendium sidebar. Then the items are found.",
+      "copy": "Copy manifest URL",
+      "copied": "Manifest URL of Beaver's Beyond Parser copied"
+    }
   }
 }

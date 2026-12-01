@@ -7,7 +7,7 @@
 
 Artificer recipes for [Beaver's Crafting](https://github.com/AngryBeaver/beavers-crafting), for the dnd5e system (D&D 2024).
 
-Requires Beaver's Crafting 4.13.0 or newer. Keep its setting "Recipes use required Items" on (the default): with it
+Requires Beaver's Crafting 4.18.3 or newer. Keep its setting "Recipes use required Items" on (the default): with it
 off, the requirements (Tinker's Tools, Artificer level) are not checked.
 
 ## What you need
@@ -18,6 +18,28 @@ off, the requirements (Tinker's Tools, Artificer level) are not checked.
   Player's Handbook modules active, their versions are used. The plans of the Artificer's own book (Manifold Tool,
   Repeating Shot, …) make items that are in no free compendium: put those items from your book in a compendium or the
   world, see [Which item you get](#which-item-you-get).
+
+### The book: Eberron: Forge of the Artificer
+Two ways to get the Artificer into Foundry:
+- **The official Foundry module**: [Eberron: Forge of the Artificer](https://foundryvtt.com/packages/dnd-forge-artificer),
+  sold in the Foundry store. Its class, features and items are found by name (see
+  [Which item you get](#which-item-you-get)).
+- **Your copy on D&D Beyond**, with Beaver's Beyond Parser (below). A D&D Beyond copy does not unlock the Foundry
+  module, they are separate purchases.
+
+### Recommended: Beaver's Beyond Parser
+Only if you own **Eberron: Forge of the Artificer** on D&D Beyond (bought, on your account):
+[Beaver's Beyond Parser](https://github.com/AngryBeaver/beavers-beyond-parser) imports your copy into compendiums of
+your world: the Artificer class with its subclasses and features, and the items of the Artificer's own plans. This module
+uses them as they are: the class (its level), the feature Tinker's Magic (its uses) and the items, nothing to set up. Without a copy on D&D Beyond it can't import the book: then put those items in a compendium or
+the world yourself.
+
+Install it on Foundry's setup screen: Add-on Modules → Install Module → Manifest URL
+`https://github.com/AngryBeaver/beavers-beyond-parser/releases/latest/download/module.json`, activate it in the world
+and use the button "Import Sourcebook" in the Compendium sidebar.
+
+When a plan's item is missing, the Gamemasters get a chat card (once per session) that says where the item comes
+from, links the parser and copies its manifest URL.
 
 ## What you get
 The compendium **D&D 2024 Artificer Recipes** with:
@@ -69,6 +91,23 @@ The feature is found by its identifier `tinkers-magic` or its name "Tinker's Mag
 - **Common Magic Item, Uncommon / Rare Wondrous Item**: one recipe with every such item as a choice. You learn these
   plans one item at a time: copy the recipe and keep the result you learned.
 - Not counted: what happens when you die (the items vanish after 1d4 days).
+
+## Tools of the Trade: halved crafting time
+Each Artificer subclass crafts one kind of item in half the time:
+
+| Subclass | Items |
+|---|---|
+| Alchemist | potions |
+| Armorer | armor and shields |
+| Artillerist | wands |
+| Battle Smith | weapons |
+| Cartographer | spell scrolls |
+
+This is a row **"Artificer: halved crafting time"** in its setting
+**Crafting hooks** (on by default). When a crafting starts, it halves the days of work (the "Day of work" steps,
+rounded up, at least 1) if a result fits a subclass of the actor, e.g. a Battle Smith's Longsword takes 1 day instead
+of 2. The GM can switch the row off or change it there; the subclass is found by its identifier
+(`battle-smith`, `alchemist`, …) with the class `artificer`.
 
 ## License
 The code is MIT licensed (see LICENSE).

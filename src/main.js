@@ -240,7 +240,10 @@ async function resolve(component, preview) {
   const found = await findItem(component.name, component.itemType);
   if (!found) {
     const message = i18n("missingItem", { name: component.name, type: component.itemType ?? "" });
-    if (!preview) ui.notifications.error(message, { permanent: true });
+    if (!preview) {
+      ui.notifications.error(message, { permanent: true });
+      await parserHint(component.name);
+    }
     throw new Error(message);
   }
   component.uuid = found.uuid;
@@ -248,9 +251,77 @@ async function resolve(component, preview) {
 }
 
 /* ---------------------------------------------------------------- */
+/*  Where the items of the book come from: Beaver's Beyond Parser     */
+/* ---------------------------------------------------------------- */
+
+// A GM cannot install a module inside a world: the card names the parser, links it and copies its manifest URL
+// for Setup → Add-on Modules → Install Module.
+const PARSER = {
+  id: "beavers-beyond-parser",
+  url: "https://github.com/AngryBeaver/beavers-beyond-parser",
+  manifest: "https://github.com/AngryBeaver/beavers-beyond-parser/releases/latest/download/module.json",
+};
+const HINT_CLASS = "beavers-artificer-parser-hint";
+const hint = { shown: false }; // once per session
+
+/** a chat card to the GMs when an item of a plan is missing: how to get the items of the book */
+async function parserHint(itemName) {
+  if (hint.shown) return;
+  hint.shown = true;
+  const parser = game.modules.get(PARSER.id);
+  const state = !parser ? "notInstalled" : parser.active ? "active" : "inactive";
+  const link = `<a href="${PARSER.url}" target="_blank" rel="noopener">Beaver's Beyond Parser</a>`;
+  const content =
+    `<div class="${HINT_CLASS}" data-state="${state}">` +
+    `<h3>${i18n("parserHint.title")}</h3>` +
+    `<p>${i18n("parserHint.missing", { item: foundry.utils.escapeHTML(itemName) })}</p>` +
+    `<p>${i18n(`parserHint.${state}`, { parser: link })}</p>` +
+    (state === "notInstalled"
+      ? `<button type="button" data-action="copy-manifest" data-manifest="${PARSER.manifest}">` +
+        `<i class="fas fa-copy"></i> ${i18n("parserHint.copy")}</button>`
+      : "") +
+    `</div>`;
+  await ChatMessage.create({
+    content,
+    whisper: ChatMessage.getWhisperRecipients("GM").map((u) => u.id),
+    speaker: { alias: game.modules.get(MODULE).title },
+    flags: { [MODULE]: { parserHint: state } },
+  });
+}
+
+Hooks.on("renderChatMessageHTML", (message, html) => {
+  const button = html.querySelector(`.${HINT_CLASS} [data-action="copy-manifest"]`);
+  if (!button) return;
+  button.addEventListener("click", async () => {
+    await game.clipboard.copyPlainText(button.dataset.manifest);
+    ui.notifications.info(i18n("parserHint.copied"));
+  });
+});
+
+/* ---------------------------------------------------------------- */
+/*  Tools of the Trade: halved crafting time, a row of Crafting hooks  */
+/* ---------------------------------------------------------------- */
+
+// The macro of the row: the GM sees it in Beaver's Crafting's setting "Crafting hooks", can switch it off or change it.
+const HALVED_TIME = "// Tools of the Trade: each Artificer subclass crafts one kind of item in half the time\nconst HALVED = {\n  \"alchemist\": (i) => i.type === \"consumable\" && i.system.type?.value === \"potion\",\n  \"armorer\": (i) => i.type === \"equipment\" && [\"light\", \"medium\", \"heavy\", \"shield\"].includes(i.system.type?.value),\n  \"artillerist\": (i) => i.type === \"consumable\" && i.system.type?.value === \"wand\",\n  \"battle-smith\": (i) => i.type === \"weapon\",\n  \"cartographer\": (i) => i.type === \"consumable\" && i.system.type?.value === \"scroll\",\n};\nconst subclasses = (actor?.items ?? []).filter((i) => i.type === \"subclass\" && i.system.classIdentifier === \"artificer\")\n  .map((i) => HALVED[i.system.identifier]).filter(Boolean);\nif (!subclasses.length) return;\nconst results = [];\nfor (const group of Object.values(recipe.output ?? {})) {\n  for (const component of Object.values(group)) {\n    const item = component.uuid ? await fromUuid(component.uuid) : undefined;\n    if (item) results.push(item);\n  }\n}\nif (!results.some((item) => subclasses.some((fits) => fits(item)))) return;\n// the days of work: steps of the kind \"IncrementStep\", rounded up\nfor (const step of Object.values(recipe.beaversTests?.ands ?? {})) {\n  if (Object.values(step.ors ?? {}).some((or) => or.type === \"IncrementStep\")) step.hits = Math.max(1, Math.ceil(step.hits / 2));\n}";
+
+// Beaver's Crafting 4.18.3+ (module.json): takes rows of other modules and waits for their start macros
+Hooks.once(`${CRAFTING}.ready`, (api) => {
+  api.addBuiltinHook({
+    name: "Artificer: halved crafting time", // the id of the row: stays the same in every language
+    hook: "start",
+    module: MODULE,
+    version: 1,
+    active: true,
+    description: i18n("halvedTime.description"),
+    code: HALVED_TIME,
+  });
+});
+
+/* ---------------------------------------------------------------- */
 
 Hooks.once("init", () => {
-  game.modules.get(MODULE).api = { tinkersMagic, replicate, resolve, findItem, artificerLevel, magicItemsMax };
+  game.modules.get(MODULE).api = { tinkersMagic, replicate, resolve, findItem, artificerLevel, magicItemsMax, hint };
 });
 
 Hooks.on("preCreateItem", (item, data) => {
