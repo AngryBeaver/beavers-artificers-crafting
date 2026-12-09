@@ -6,7 +6,6 @@
 //   then any compendium or world item with the same name and type
 // The Scripts of the compendium call game.modules.get("beavers-artificer-crafting").api.
 
-import { checkOutdatedRecipes } from "./outdated.js";
 
 const MODULE = "beavers-artificer-crafting";
 const CRAFTING = "beavers-crafting";
@@ -359,5 +358,3 @@ Hooks.on("dnd5e.restCompleted", async (actor, result) => {
   await actor.unsetFlag(MODULE, REST_FLAG);
 });
 
-// after an update: asks the Gamemaster to delete older copies of the compendium recipes in the world
-checkOutdatedRecipes(MODULE, "beaversArtificersCrafting");

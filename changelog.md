@@ -1,3 +1,8 @@
+## 2.0.1
+- Needs Beaver's Crafting 5.1.4 or newer: it tells the Gamemaster about old copies of the recipes in the world, for
+  all Beaver's modules in one short dialog (before, each module asked on its own). It also finds copies without a
+  record of their compendium (by name) and copies imported with Foundry 11; a long list scrolls.
+
 ## 2.0.0
 - requires Beaver's Crafting 5.1.2 (was 4.18.3): the recipes are used from the compendium, nothing to import
 - the recipes are stored in the shape of Beaver's Crafting 5.0 and their code uses its API (`ctx`); the setting

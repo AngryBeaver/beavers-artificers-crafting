@@ -7,7 +7,7 @@
 
 Artificer recipes for [Beaver's Crafting](https://github.com/AngryBeaver/beavers-crafting), for the dnd5e system (D&D 2024).
 
-Requires Beaver's Crafting 5.1.2 or newer (the recipes are used from the compendium, nothing to import). Keep its
+Requires Beaver's Crafting 5.1.4 or newer (the recipes are used from the compendium, nothing to import). Keep its
 setting "Recipes use required Items" on (the default): with it off, the requirements (Tinker's Tools, Artificer level)
 are not checked.
 
