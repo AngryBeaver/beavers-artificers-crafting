@@ -7,8 +7,13 @@
 
 Artificer recipes for [Beaver's Crafting](https://github.com/AngryBeaver/beavers-crafting), for the dnd5e system (D&D 2024).
 
-Requires Beaver's Crafting 4.18.3 or newer. Keep its setting "Recipes use required Items" on (the default): with it
-off, the requirements (Tinker's Tools, Artificer level) are not checked.
+Requires Beaver's Crafting 5.1.2 or newer (the recipes are used from the compendium, nothing to import). Keep its
+setting "Recipes use required Items" on (the default): with it off, the requirements (Tinker's Tools, Artificer level)
+are not checked.
+
+Upgrading from 1.x: **delete the recipes you imported into the world before**. A world recipe with the same name
+replaces the compendium's, also for players who can't see it: the old version would stay. Plans an Artificer learned
+before keep working until Beaver's Crafting 6.0: give them again to get the new version.
 
 ## What you need
 - **The Artificer**: the D&D 2024 Artificer is not in the SRD 5.2. You need the book with the Artificer and its class

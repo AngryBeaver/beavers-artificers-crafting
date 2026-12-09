@@ -65,8 +65,6 @@ function find(name, type) {
 }
 
 const id = (base) => "bac" + createHash("sha1").update(base).digest("hex").slice(0, 13);
-const key = (uuid, name) => (uuid || "name-" + name).replace(/[^a-zA-Z0-9]/g, "-");
-
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 const write = (file, doc) => fs.writeFileSync(path.join(OUT, file), JSON.stringify(doc, null, 2) + "\n");
@@ -89,14 +87,20 @@ function component({ name, type, img, uuid = "", quantity = 1, flags }) {
     name, type: "Item", quantity, itemType: type ?? found?.item.type,
   };
   if (flags) data.flags = flags;
-  return { key: key(uuid, name), data };
+  return { data };
 }
 const fromItem = (name, type, flags) => {
   const found = find(name, type);
   if (!found) throw new Error(`missing item ${name} (${type ?? "any type"})`);
   return component({ name, type: found.item.type, img: found.item.img, uuid: found.uuid, flags });
 };
-const entries = (components) => Object.fromEntries(components.map((c) => [c.key, c.data]));
+const KINDS = { Item: "item", Script: "script" };
+/** a recipe line of Beaver's Crafting 5.0: the component (4.x) is kept in data, as the recipe sheet keeps it */
+const ingredient = ({ data: c }) => ({
+  kind: KINDS[c.type] ?? "item", ref: c.uuid, qty: c.quantity, name: c.name, img: c.img, data: { component: c },
+});
+/** one line per component, each line one option */
+const lines = (components) => components.map((c, i) => ({ id: String(i + 1), options: [ingredient(c)] }));
 
 /** writes a Script item into the pack, returns it as a component; the Scripts folder keeps this order */
 let scriptSort = 0;
@@ -109,10 +113,10 @@ function script(name, idBase, code, description, img, folderId) {
     flags: { "beavers-crafting": { subtype: "Script", script: { macro: code } } },
   });
   const uuid = `Compendium.${NS}.${PACK}.Item.${_id}`;
-  return { key: key(uuid), data: { id: _id, uuid, img, name, type: "Script", quantity: 1, itemType: "loot" } };
+  return { data: { id: _id, uuid, img, name, type: "Script", quantity: 1, itemType: "loot" } };
 }
 
-/** writes a recipe item into the pack */
+/** writes a recipe item into the pack (Beaver's Crafting 5.0 shape; name and image are the item's) */
 function recipe({ idBase, name, img, folderId, craftFolder, required, input, output, instruction }) {
   const _id = id("recipe" + idBase);
   write(`recipe-${idBase}.json`, {
@@ -122,12 +126,17 @@ function recipe({ idBase, name, img, folderId, craftFolder, required, input, out
       "beavers-crafting": {
         subtype: "Recipe",
         recipe: {
-          required: Object.fromEntries(required.map((c, i) => [i + 1, entries([c])])),
-          input: Object.fromEntries(input.map((c, i) => [i + 1, entries([c])])),
-          output: { 1: entries(output) },
-          macro: RESOLVE_MACRO,
+          version: 5,
+          kind: "recipe",
           folder: craftFolder,
           instruction,
+          activation: [],
+          requires: lines(required),
+          costs: lines(input),
+          // one result: the options are the items to choose from
+          results: [{ id: "1", options: output.map(ingredient) }],
+          consumeOnFail: false,
+          code: RESOLVE_CODE,
         },
       },
     },
@@ -137,9 +146,9 @@ function recipe({ idBase, name, img, folderId, craftFolder, required, input, out
 const api = `game.modules.get("${NS}").api`;
 // every result: the Dungeon Master's Guide / Player's Handbook item when active, else the SRD, else any item
 // with that name and type; none: an error stops the crafting
-const RESOLVE_MACRO = `{
-  async resultChosen(component, preview) {
-    await ${api}.resolve(component, preview);
+const RESOLVE_CODE = `{
+  async chosen(ingredient, section, preview) {
+    if (section === "results") await ${api}.resolve(ingredient, preview);
   }
 }`;
 

@@ -1,3 +1,15 @@
+## 2.0.0
+- requires Beaver's Crafting 5.1.2 (was 4.18.3): the recipes are used from the compendium, nothing to import
+- the recipes are stored in the shape of Beaver's Crafting 5.0 and their code uses its API (`ctx`); the setting
+  "Code on the 4.x API" of Beaver's Crafting no longer lists them
+- the row "Artificer: halved crafting time" of the setting Crafting hooks uses `ctx` (version 2: replaces the stored
+  row; changes you made to it are replaced as well)
+- Upgrading: **delete the recipes you imported into the world before**; they are the old version, and a world recipe
+  with the same name replaces the compendium's, also for players who can't see it. Plans an Artificer learned
+  before keep working until Beaver's Crafting 6.0: give them again to get the new version
+- After an update the Gamemaster is told when the world has older copies of the compendium recipes
+  and can delete them with one click; asked at every login until "Delete them" or "Keep them" is chosen.
+
 ## 1.1.0
 - requires Beaver's Crafting 4.18.3 (was 4.13.0)
 - **Tools of the Trade, halved crafting time**: with Beaver's Crafting 4.18.3 a row "Artificer: halved crafting time" in

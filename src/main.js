@@ -6,6 +6,8 @@
 //   then any compendium or world item with the same name and type
 // The Scripts of the compendium call game.modules.get("beavers-artificer-crafting").api.
 
+import { checkOutdatedRecipes } from "./outdated.js";
+
 const MODULE = "beavers-artificer-crafting";
 const CRAFTING = "beavers-crafting";
 const REST_FLAG = "rest"; // { tinkersMagic: number, replicated: number, plans: string[] } since the last long rest
@@ -235,19 +237,32 @@ async function findItem(name, type) {
   return item ? { uuid: item.uuid, img: item.img } : undefined;
 }
 
-/** recipe macro "resultChosen": points the result at the item found; none found: an error stops the crafting */
-async function resolve(component, preview) {
-  const found = await findItem(component.name, component.itemType);
+/**
+ * recipe code "chosen" of a result: points it at the item found; none found: an error stops the crafting.
+ * line: a Beaver's Crafting 5.0 ingredient (kind, ref, data.component), or the 4.x component of a plan an actor
+ * learned before (its code still calls resolve(component, preview)).
+ */
+async function resolve(line, preview) {
+  const component = line.kind ? line.data?.component : line;
+  const type = component?.itemType;
+  const found = await findItem(line.name, type);
   if (!found) {
-    const message = i18n("missingItem", { name: component.name, type: component.itemType ?? "" });
+    const message = i18n("missingItem", { name: line.name, type: type ?? "" });
     if (!preview) {
       ui.notifications.error(message, { permanent: true });
-      await parserHint(component.name);
+      await parserHint(line.name);
     }
     throw new Error(message);
   }
-  component.uuid = found.uuid;
-  if (found.img) component.img = found.img;
+  if (line.kind) {
+    line.ref = found.uuid;
+    if (found.img) line.img = found.img;
+  }
+  // the item is given from the component (its flags: replicated, plan, noStack)
+  if (component) {
+    component.uuid = found.uuid;
+    if (found.img) component.img = found.img;
+  }
 }
 
 /* ---------------------------------------------------------------- */
@@ -303,15 +318,15 @@ Hooks.on("renderChatMessageHTML", (message, html) => {
 /* ---------------------------------------------------------------- */
 
 // The macro of the row: the GM sees it in Beaver's Crafting's setting "Crafting hooks", can switch it off or change it.
-const HALVED_TIME = "// Tools of the Trade: each Artificer subclass crafts one kind of item in half the time\nconst HALVED = {\n  \"alchemist\": (i) => i.type === \"consumable\" && i.system.type?.value === \"potion\",\n  \"armorer\": (i) => i.type === \"equipment\" && [\"light\", \"medium\", \"heavy\", \"shield\"].includes(i.system.type?.value),\n  \"artillerist\": (i) => i.type === \"consumable\" && i.system.type?.value === \"wand\",\n  \"battle-smith\": (i) => i.type === \"weapon\",\n  \"cartographer\": (i) => i.type === \"consumable\" && i.system.type?.value === \"scroll\",\n};\nconst subclasses = (actor?.items ?? []).filter((i) => i.type === \"subclass\" && i.system.classIdentifier === \"artificer\")\n  .map((i) => HALVED[i.system.identifier]).filter(Boolean);\nif (!subclasses.length) return;\nconst results = [];\nfor (const group of Object.values(recipe.output ?? {})) {\n  for (const component of Object.values(group)) {\n    const item = component.uuid ? await fromUuid(component.uuid) : undefined;\n    if (item) results.push(item);\n  }\n}\nif (!results.some((item) => subclasses.some((fits) => fits(item)))) return;\n// the days of work: steps of the kind \"IncrementStep\", rounded up\nfor (const step of Object.values(recipe.beaversTests?.ands ?? {})) {\n  if (Object.values(step.ors ?? {}).some((or) => or.type === \"IncrementStep\")) step.hits = Math.max(1, Math.ceil(step.hits / 2));\n}";
+const HALVED_TIME = "// Tools of the Trade: each Artificer subclass crafts one kind of item in half the time\nconst HALVED = {\n  \"alchemist\": (i) => i.type === \"consumable\" && i.system.type?.value === \"potion\",\n  \"armorer\": (i) => i.type === \"equipment\" && [\"light\", \"medium\", \"heavy\", \"shield\"].includes(i.system.type?.value),\n  \"artillerist\": (i) => i.type === \"consumable\" && i.system.type?.value === \"wand\",\n  \"battle-smith\": (i) => i.type === \"weapon\",\n  \"cartographer\": (i) => i.type === \"consumable\" && i.system.type?.value === \"scroll\",\n};\nconst subclasses = (actor?.items ?? []).filter((i) => i.type === \"subclass\" && i.system.classIdentifier === \"artificer\")\n  .map((i) => HALVED[i.system.identifier]).filter(Boolean);\nif (!subclasses.length) return;\nconst results = [];\nfor (const ingredient of ctx.results.list()) {\n  const item = ingredient.ref ? await fromUuid(ingredient.ref) : undefined;\n  if (item) results.push(item);\n}\nif (!results.some((item) => subclasses.some((fits) => fits(item)))) return;\n// the days of work: steps with a check of the kind \"IncrementStep\", rounded up\nfor (const step of ctx.checks?.steps ?? []) {\n  if (step.options.some((option) => option.type === \"IncrementStep\")) step.hits = Math.max(1, Math.ceil(step.hits / 2));\n}";
 
-// Beaver's Crafting 4.18.3+ (module.json): takes rows of other modules and waits for their start macros
+// Beaver's Crafting 5.0+ (module.json): takes rows of other modules, waits for their start macros; they get ctx
 Hooks.once(`${CRAFTING}.ready`, (api) => {
   api.addBuiltinHook({
     name: "Artificer: halved crafting time", // the id of the row: stays the same in every language
     hook: "start",
     module: MODULE,
-    version: 1,
+    version: 2, // 2: crafting 5.0 (ctx)
     active: true,
     description: i18n("halvedTime.description"),
     code: HALVED_TIME,
@@ -343,3 +358,6 @@ Hooks.on("dnd5e.restCompleted", async (actor, result) => {
   if (!result?.longRest || !actor?.isOwner || !actor.getFlag(MODULE, REST_FLAG)) return;
   await actor.unsetFlag(MODULE, REST_FLAG);
 });
+
+// after an update: asks the Gamemaster to delete older copies of the compendium recipes in the world
+checkOutdatedRecipes(MODULE, "beaversArtificersCrafting");

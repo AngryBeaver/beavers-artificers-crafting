@@ -14,930 +14,1333 @@
     "beavers-crafting": {
       "subtype": "Recipe",
       "recipe": {
-        "required": {
-          "1": {
-            "Compendium-dnd-players-handbook-equipment-Item-phbtulTinkersToo": {
-              "id": "phbtulTinkersToo",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbtulTinkersToo",
-              "img": "icons/commodities/cloth/thread-spindle-white-needle.webp",
-              "name": "Tinker's Tools",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "tool"
-            }
-          },
-          "2": {
-            "Compendium-beavers-artificer-crafting-artificer-recipes-Item-bacbe532fc63a6f1": {
-              "id": "bacbe532fc63a6f1",
-              "uuid": "Compendium.beavers-artificer-crafting.artificer-recipes.Item.bacbe532fc63a6f1",
-              "img": "icons/sundries/books/book-worn-blue.webp",
-              "name": "Artificer level 10",
-              "type": "Script",
-              "quantity": 1,
-              "itemType": "loot"
-            }
-          }
-        },
-        "input": {
-          "1": {
-            "Compendium-beavers-artificer-crafting-artificer-recipes-Item-bac068e6e6227e92": {
-              "id": "bac068e6e6227e92",
-              "uuid": "Compendium.beavers-artificer-crafting.artificer-recipes.Item.bac068e6e6227e92",
-              "img": "icons/magic/symbols/runes-star-pentagon-blue.webp",
-              "name": "Replicate Magic Item",
-              "type": "Script",
-              "quantity": 1,
-              "itemType": "loot"
-            }
-          }
-        },
-        "output": {
-          "1": {
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepBattleaxe0": {
-              "id": "phbwepBattleaxe0",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepBattleaxe0",
-              "img": "modules/dnd-players-handbook/assets/icons/items/battleaxe.webp",
-              "name": "Battleaxe",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepBlowgun000": {
-              "id": "phbwepBlowgun000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepBlowgun000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/blowgun.webp",
-              "name": "Blowgun",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepClub000000": {
-              "id": "phbwepClub000000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepClub000000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/club.webp",
-              "name": "Club",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepDagger0000": {
-              "id": "phbwepDagger0000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepDagger0000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/dagger.webp",
-              "name": "Dagger",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepDart000000": {
-              "id": "phbwepDart000000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepDart000000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/dart.webp",
-              "name": "Dart",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepFlail00000": {
-              "id": "phbwepFlail00000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepFlail00000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/flail.webp",
-              "name": "Flail",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepGlaive0000": {
-              "id": "phbwepGlaive0000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepGlaive0000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/glaive.webp",
-              "name": "Glaive",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepGreataxe00": {
-              "id": "phbwepGreataxe00",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepGreataxe00",
-              "img": "modules/dnd-players-handbook/assets/icons/items/greataxe.webp",
-              "name": "Greataxe",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepGreatclub0": {
-              "id": "phbwepGreatclub0",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepGreatclub0",
-              "img": "modules/dnd-players-handbook/assets/icons/items/greatclub.webp",
-              "name": "Greatclub",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepGreatsword": {
-              "id": "phbwepGreatsword",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepGreatsword",
-              "img": "modules/dnd-players-handbook/assets/icons/items/greatsword.webp",
-              "name": "Greatsword",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepHalberd000": {
-              "id": "phbwepHalberd000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepHalberd000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/halberd.webp",
-              "name": "Halberd",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepHandCrossb": {
-              "id": "phbwepHandCrossb",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepHandCrossb",
-              "img": "modules/dnd-players-handbook/assets/icons/items/hand-crossbow.webp",
-              "name": "Hand Crossbow",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepHandaxe000": {
-              "id": "phbwepHandaxe000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepHandaxe000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/handaxe.webp",
-              "name": "Handaxe",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepHeavyCross": {
-              "id": "phbwepHeavyCross",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepHeavyCross",
-              "img": "modules/dnd-players-handbook/assets/icons/items/heavy-crossbow.webp",
-              "name": "Heavy Crossbow",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepJavelin000": {
-              "id": "phbwepJavelin000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepJavelin000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/javelin.webp",
-              "name": "Javelin",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepLance00000": {
-              "id": "phbwepLance00000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepLance00000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/lance.webp",
-              "name": "Lance",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepLightCross": {
-              "id": "phbwepLightCross",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepLightCross",
-              "img": "modules/dnd-players-handbook/assets/icons/items/light-crossbow.webp",
-              "name": "Light Crossbow",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepLightHamme": {
-              "id": "phbwepLightHamme",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepLightHamme",
-              "img": "modules/dnd-players-handbook/assets/icons/items/light-hammer.webp",
-              "name": "Light Hammer",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepLongbow000": {
-              "id": "phbwepLongbow000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepLongbow000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/longbow.webp",
-              "name": "Longbow",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepLongsword0": {
-              "id": "phbwepLongsword0",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepLongsword0",
-              "img": "modules/dnd-players-handbook/assets/icons/items/longsword.webp",
-              "name": "Longsword",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepMace000000": {
-              "id": "phbwepMace000000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepMace000000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/mace.webp",
-              "name": "Mace",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepMaul000000": {
-              "id": "phbwepMaul000000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepMaul000000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/maul.webp",
-              "name": "Maul",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepMorningsta": {
-              "id": "phbwepMorningsta",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepMorningsta",
-              "img": "modules/dnd-players-handbook/assets/icons/items/morningstar.webp",
-              "name": "Morningstar",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepMusket0000": {
-              "id": "phbwepMusket0000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepMusket0000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/musket.webp",
-              "name": "Musket",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepPike000000": {
-              "id": "phbwepPike000000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepPike000000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/pike.webp",
-              "name": "Pike",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepPistol0000": {
-              "id": "phbwepPistol0000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepPistol0000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/pistol.webp",
-              "name": "Pistol",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepQuartersta": {
-              "id": "phbwepQuartersta",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepQuartersta",
-              "img": "modules/dnd-players-handbook/assets/icons/items/quarterstaff.webp",
-              "name": "Quarterstaff",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepRapier0000": {
-              "id": "phbwepRapier0000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepRapier0000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/rapier.webp",
-              "name": "Rapier",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepScimitar00": {
-              "id": "phbwepScimitar00",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepScimitar00",
-              "img": "modules/dnd-players-handbook/assets/icons/items/scimitar.webp",
-              "name": "Scimitar",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepShortbow00": {
-              "id": "phbwepShortbow00",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepShortbow00",
-              "img": "modules/dnd-players-handbook/assets/icons/items/shortbow.webp",
-              "name": "Shortbow",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepShortsword": {
-              "id": "phbwepShortsword",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepShortsword",
-              "img": "modules/dnd-players-handbook/assets/icons/items/shortsword.webp",
-              "name": "Shortsword",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepSickle0000": {
-              "id": "phbwepSickle0000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepSickle0000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/sickle.webp",
-              "name": "Sickle",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepSling00000": {
-              "id": "phbwepSling00000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepSling00000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/sling.webp",
-              "name": "Sling",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepSpear00000": {
-              "id": "phbwepSpear00000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepSpear00000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/spear.webp",
-              "name": "Spear",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbafcStaffalsoa": {
-              "id": "phbafcStaffalsoa",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbafcStaffalsoa",
-              "img": "icons/weapons/staves/staff-ornate-jeweled-blue.webp",
-              "name": "Staff",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepTrident000": {
-              "id": "phbwepTrident000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepTrident000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/trident.webp",
-              "name": "Trident",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepWarPick000": {
-              "id": "phbwepWarPick000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepWarPick000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/war-pick.webp",
-              "name": "War Pick",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepWarhammer0": {
-              "id": "phbwepWarhammer0",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepWarhammer0",
-              "img": "modules/dnd-players-handbook/assets/icons/items/warhammer.webp",
-              "name": "Warhammer",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbwepWhip000000": {
-              "id": "phbwepWhip000000",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepWhip000000",
-              "img": "modules/dnd-players-handbook/assets/icons/items/whip.webp",
-              "name": "Whip",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            },
-            "Compendium-dnd-players-handbook-equipment-Item-phbdfcWoodenstaf": {
-              "id": "phbdfcWoodenstaf",
-              "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbdfcWoodenstaf",
-              "img": "icons/weapons/staves/staff-nature-spiral.webp",
-              "name": "Wooden staff",
-              "type": "Item",
-              "quantity": 1,
-              "itemType": "weapon",
-              "flags": {
-                "beavers-crafting": {
-                  "noStack": true
-                },
-                "beavers-artificer-crafting": {
-                  "replicated": true,
-                  "plan": "Plan: Weapon, +2",
-                  "enchant": {
-                    "kind": "weapon",
-                    "bonus": 2
-                  }
-                }
-              }
-            }
-          }
-        },
-        "macro": "{\n  async resultChosen(component, preview) {\n    await game.modules.get(\"beavers-artificer-crafting\").api.resolve(component, preview);\n  }\n}",
+        "version": 5,
+        "kind": "recipe",
         "folder": "Artificer.Plans (Level 10+)",
-        "instruction": "<p>A plan of Replicate Magic Item (D&amp;D 2024 Artificer, level 10+).</p>\n<ul>\n<li>Learn the plan: put this recipe on the Artificer. Removing it from the actor makes its items vanish.</li>\n<li>Requires Tinker's Tools and Artificer level 10.</li>\n<li>Costs one item of Replicate Magic Item until the next long rest (see the Script \"Replicate Magic Item\").</li>\n<li>More items than the Artificer level allows: the oldest one vanishes.</li>\n<li>Choose the base item; it gets +2 when it is created.</li>\n</ul>"
+        "instruction": "<p>A plan of Replicate Magic Item (D&amp;D 2024 Artificer, level 10+).</p>\n<ul>\n<li>Learn the plan: put this recipe on the Artificer. Removing it from the actor makes its items vanish.</li>\n<li>Requires Tinker's Tools and Artificer level 10.</li>\n<li>Costs one item of Replicate Magic Item until the next long rest (see the Script \"Replicate Magic Item\").</li>\n<li>More items than the Artificer level allows: the oldest one vanishes.</li>\n<li>Choose the base item; it gets +2 when it is created.</li>\n</ul>",
+        "activation": [],
+        "requires": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbtulTinkersToo",
+                "qty": 1,
+                "name": "Tinker's Tools",
+                "img": "icons/commodities/cloth/thread-spindle-white-needle.webp",
+                "data": {
+                  "component": {
+                    "id": "phbtulTinkersToo",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbtulTinkersToo",
+                    "img": "icons/commodities/cloth/thread-spindle-white-needle.webp",
+                    "name": "Tinker's Tools",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "tool"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "options": [
+              {
+                "kind": "script",
+                "ref": "Compendium.beavers-artificer-crafting.artificer-recipes.Item.bacbe532fc63a6f1",
+                "qty": 1,
+                "name": "Artificer level 10",
+                "img": "icons/sundries/books/book-worn-blue.webp",
+                "data": {
+                  "component": {
+                    "id": "bacbe532fc63a6f1",
+                    "uuid": "Compendium.beavers-artificer-crafting.artificer-recipes.Item.bacbe532fc63a6f1",
+                    "img": "icons/sundries/books/book-worn-blue.webp",
+                    "name": "Artificer level 10",
+                    "type": "Script",
+                    "quantity": 1,
+                    "itemType": "loot"
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "costs": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "script",
+                "ref": "Compendium.beavers-artificer-crafting.artificer-recipes.Item.bac068e6e6227e92",
+                "qty": 1,
+                "name": "Replicate Magic Item",
+                "img": "icons/magic/symbols/runes-star-pentagon-blue.webp",
+                "data": {
+                  "component": {
+                    "id": "bac068e6e6227e92",
+                    "uuid": "Compendium.beavers-artificer-crafting.artificer-recipes.Item.bac068e6e6227e92",
+                    "img": "icons/magic/symbols/runes-star-pentagon-blue.webp",
+                    "name": "Replicate Magic Item",
+                    "type": "Script",
+                    "quantity": 1,
+                    "itemType": "loot"
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "results": [
+          {
+            "id": "1",
+            "options": [
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepBattleaxe0",
+                "qty": 1,
+                "name": "Battleaxe",
+                "img": "modules/dnd-players-handbook/assets/icons/items/battleaxe.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepBattleaxe0",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepBattleaxe0",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/battleaxe.webp",
+                    "name": "Battleaxe",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepBlowgun000",
+                "qty": 1,
+                "name": "Blowgun",
+                "img": "modules/dnd-players-handbook/assets/icons/items/blowgun.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepBlowgun000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepBlowgun000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/blowgun.webp",
+                    "name": "Blowgun",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepClub000000",
+                "qty": 1,
+                "name": "Club",
+                "img": "modules/dnd-players-handbook/assets/icons/items/club.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepClub000000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepClub000000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/club.webp",
+                    "name": "Club",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepDagger0000",
+                "qty": 1,
+                "name": "Dagger",
+                "img": "modules/dnd-players-handbook/assets/icons/items/dagger.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepDagger0000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepDagger0000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/dagger.webp",
+                    "name": "Dagger",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepDart000000",
+                "qty": 1,
+                "name": "Dart",
+                "img": "modules/dnd-players-handbook/assets/icons/items/dart.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepDart000000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepDart000000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/dart.webp",
+                    "name": "Dart",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepFlail00000",
+                "qty": 1,
+                "name": "Flail",
+                "img": "modules/dnd-players-handbook/assets/icons/items/flail.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepFlail00000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepFlail00000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/flail.webp",
+                    "name": "Flail",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepGlaive0000",
+                "qty": 1,
+                "name": "Glaive",
+                "img": "modules/dnd-players-handbook/assets/icons/items/glaive.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepGlaive0000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepGlaive0000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/glaive.webp",
+                    "name": "Glaive",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepGreataxe00",
+                "qty": 1,
+                "name": "Greataxe",
+                "img": "modules/dnd-players-handbook/assets/icons/items/greataxe.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepGreataxe00",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepGreataxe00",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/greataxe.webp",
+                    "name": "Greataxe",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepGreatclub0",
+                "qty": 1,
+                "name": "Greatclub",
+                "img": "modules/dnd-players-handbook/assets/icons/items/greatclub.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepGreatclub0",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepGreatclub0",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/greatclub.webp",
+                    "name": "Greatclub",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepGreatsword",
+                "qty": 1,
+                "name": "Greatsword",
+                "img": "modules/dnd-players-handbook/assets/icons/items/greatsword.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepGreatsword",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepGreatsword",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/greatsword.webp",
+                    "name": "Greatsword",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepHalberd000",
+                "qty": 1,
+                "name": "Halberd",
+                "img": "modules/dnd-players-handbook/assets/icons/items/halberd.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepHalberd000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepHalberd000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/halberd.webp",
+                    "name": "Halberd",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepHandCrossb",
+                "qty": 1,
+                "name": "Hand Crossbow",
+                "img": "modules/dnd-players-handbook/assets/icons/items/hand-crossbow.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepHandCrossb",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepHandCrossb",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/hand-crossbow.webp",
+                    "name": "Hand Crossbow",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepHandaxe000",
+                "qty": 1,
+                "name": "Handaxe",
+                "img": "modules/dnd-players-handbook/assets/icons/items/handaxe.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepHandaxe000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepHandaxe000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/handaxe.webp",
+                    "name": "Handaxe",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepHeavyCross",
+                "qty": 1,
+                "name": "Heavy Crossbow",
+                "img": "modules/dnd-players-handbook/assets/icons/items/heavy-crossbow.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepHeavyCross",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepHeavyCross",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/heavy-crossbow.webp",
+                    "name": "Heavy Crossbow",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepJavelin000",
+                "qty": 1,
+                "name": "Javelin",
+                "img": "modules/dnd-players-handbook/assets/icons/items/javelin.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepJavelin000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepJavelin000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/javelin.webp",
+                    "name": "Javelin",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepLance00000",
+                "qty": 1,
+                "name": "Lance",
+                "img": "modules/dnd-players-handbook/assets/icons/items/lance.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepLance00000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepLance00000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/lance.webp",
+                    "name": "Lance",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepLightCross",
+                "qty": 1,
+                "name": "Light Crossbow",
+                "img": "modules/dnd-players-handbook/assets/icons/items/light-crossbow.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepLightCross",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepLightCross",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/light-crossbow.webp",
+                    "name": "Light Crossbow",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepLightHamme",
+                "qty": 1,
+                "name": "Light Hammer",
+                "img": "modules/dnd-players-handbook/assets/icons/items/light-hammer.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepLightHamme",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepLightHamme",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/light-hammer.webp",
+                    "name": "Light Hammer",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepLongbow000",
+                "qty": 1,
+                "name": "Longbow",
+                "img": "modules/dnd-players-handbook/assets/icons/items/longbow.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepLongbow000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepLongbow000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/longbow.webp",
+                    "name": "Longbow",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepLongsword0",
+                "qty": 1,
+                "name": "Longsword",
+                "img": "modules/dnd-players-handbook/assets/icons/items/longsword.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepLongsword0",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepLongsword0",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/longsword.webp",
+                    "name": "Longsword",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepMace000000",
+                "qty": 1,
+                "name": "Mace",
+                "img": "modules/dnd-players-handbook/assets/icons/items/mace.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepMace000000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepMace000000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/mace.webp",
+                    "name": "Mace",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepMaul000000",
+                "qty": 1,
+                "name": "Maul",
+                "img": "modules/dnd-players-handbook/assets/icons/items/maul.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepMaul000000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepMaul000000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/maul.webp",
+                    "name": "Maul",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepMorningsta",
+                "qty": 1,
+                "name": "Morningstar",
+                "img": "modules/dnd-players-handbook/assets/icons/items/morningstar.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepMorningsta",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepMorningsta",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/morningstar.webp",
+                    "name": "Morningstar",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepMusket0000",
+                "qty": 1,
+                "name": "Musket",
+                "img": "modules/dnd-players-handbook/assets/icons/items/musket.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepMusket0000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepMusket0000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/musket.webp",
+                    "name": "Musket",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepPike000000",
+                "qty": 1,
+                "name": "Pike",
+                "img": "modules/dnd-players-handbook/assets/icons/items/pike.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepPike000000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepPike000000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/pike.webp",
+                    "name": "Pike",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepPistol0000",
+                "qty": 1,
+                "name": "Pistol",
+                "img": "modules/dnd-players-handbook/assets/icons/items/pistol.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepPistol0000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepPistol0000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/pistol.webp",
+                    "name": "Pistol",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepQuartersta",
+                "qty": 1,
+                "name": "Quarterstaff",
+                "img": "modules/dnd-players-handbook/assets/icons/items/quarterstaff.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepQuartersta",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepQuartersta",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/quarterstaff.webp",
+                    "name": "Quarterstaff",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepRapier0000",
+                "qty": 1,
+                "name": "Rapier",
+                "img": "modules/dnd-players-handbook/assets/icons/items/rapier.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepRapier0000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepRapier0000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/rapier.webp",
+                    "name": "Rapier",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepScimitar00",
+                "qty": 1,
+                "name": "Scimitar",
+                "img": "modules/dnd-players-handbook/assets/icons/items/scimitar.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepScimitar00",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepScimitar00",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/scimitar.webp",
+                    "name": "Scimitar",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepShortbow00",
+                "qty": 1,
+                "name": "Shortbow",
+                "img": "modules/dnd-players-handbook/assets/icons/items/shortbow.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepShortbow00",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepShortbow00",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/shortbow.webp",
+                    "name": "Shortbow",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepShortsword",
+                "qty": 1,
+                "name": "Shortsword",
+                "img": "modules/dnd-players-handbook/assets/icons/items/shortsword.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepShortsword",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepShortsword",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/shortsword.webp",
+                    "name": "Shortsword",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepSickle0000",
+                "qty": 1,
+                "name": "Sickle",
+                "img": "modules/dnd-players-handbook/assets/icons/items/sickle.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepSickle0000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepSickle0000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/sickle.webp",
+                    "name": "Sickle",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepSling00000",
+                "qty": 1,
+                "name": "Sling",
+                "img": "modules/dnd-players-handbook/assets/icons/items/sling.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepSling00000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepSling00000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/sling.webp",
+                    "name": "Sling",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepSpear00000",
+                "qty": 1,
+                "name": "Spear",
+                "img": "modules/dnd-players-handbook/assets/icons/items/spear.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepSpear00000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepSpear00000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/spear.webp",
+                    "name": "Spear",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbafcStaffalsoa",
+                "qty": 1,
+                "name": "Staff",
+                "img": "icons/weapons/staves/staff-ornate-jeweled-blue.webp",
+                "data": {
+                  "component": {
+                    "id": "phbafcStaffalsoa",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbafcStaffalsoa",
+                    "img": "icons/weapons/staves/staff-ornate-jeweled-blue.webp",
+                    "name": "Staff",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepTrident000",
+                "qty": 1,
+                "name": "Trident",
+                "img": "modules/dnd-players-handbook/assets/icons/items/trident.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepTrident000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepTrident000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/trident.webp",
+                    "name": "Trident",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepWarPick000",
+                "qty": 1,
+                "name": "War Pick",
+                "img": "modules/dnd-players-handbook/assets/icons/items/war-pick.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepWarPick000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepWarPick000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/war-pick.webp",
+                    "name": "War Pick",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepWarhammer0",
+                "qty": 1,
+                "name": "Warhammer",
+                "img": "modules/dnd-players-handbook/assets/icons/items/warhammer.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepWarhammer0",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepWarhammer0",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/warhammer.webp",
+                    "name": "Warhammer",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbwepWhip000000",
+                "qty": 1,
+                "name": "Whip",
+                "img": "modules/dnd-players-handbook/assets/icons/items/whip.webp",
+                "data": {
+                  "component": {
+                    "id": "phbwepWhip000000",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbwepWhip000000",
+                    "img": "modules/dnd-players-handbook/assets/icons/items/whip.webp",
+                    "name": "Whip",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "item",
+                "ref": "Compendium.dnd-players-handbook.equipment.Item.phbdfcWoodenstaf",
+                "qty": 1,
+                "name": "Wooden staff",
+                "img": "icons/weapons/staves/staff-nature-spiral.webp",
+                "data": {
+                  "component": {
+                    "id": "phbdfcWoodenstaf",
+                    "uuid": "Compendium.dnd-players-handbook.equipment.Item.phbdfcWoodenstaf",
+                    "img": "icons/weapons/staves/staff-nature-spiral.webp",
+                    "name": "Wooden staff",
+                    "type": "Item",
+                    "quantity": 1,
+                    "itemType": "weapon",
+                    "flags": {
+                      "beavers-crafting": {
+                        "noStack": true
+                      },
+                      "beavers-artificer-crafting": {
+                        "replicated": true,
+                        "plan": "Plan: Weapon, +2",
+                        "enchant": {
+                          "kind": "weapon",
+                          "bonus": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "consumeOnFail": false,
+        "code": "{\n  async chosen(ingredient, section, preview) {\n    if (section === \"results\") await game.modules.get(\"beavers-artificer-crafting\").api.resolve(ingredient, preview);\n  }\n}"
       }
     }
   }
